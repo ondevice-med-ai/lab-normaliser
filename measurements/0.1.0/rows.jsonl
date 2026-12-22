@@ -1,0 +1,100 @@
+{"id": "row-001", "group": "typical", "row": {"name": "GLOBULI BIANCHI (WBC)", "unit": "10^3/uL", "specimen": "Sangue intero EDTA", "section": "ESAME EMOCROMOCITOMETRICO", "language": "it"}, "answers": ["leukocytes", "leukocytes"], "expected": "leukocytes"}
+{"id": "row-002", "group": "typical", "row": {"name": "Emoglobina (Hb)", "unit": "g/dL", "section": "Emocromo", "language": "it"}, "answers": ["hemoglobin", "hemoglobin"], "expected": "hemoglobin"}
+{"id": "row-003", "group": "typical", "row": {"name": "Piastrine", "unit": "10^9/L", "specimen": "Sangue EDTA", "section": "EMOCROMOCITOMETRIA", "language": "it"}, "answers": ["platelets", "platelets"], "expected": "platelets"}
+{"id": "row-004", "group": "typical", "row": {"name": "MCV (Volume corpuscolare medio)", "unit": "fL", "section": "INDICI ERITROCITARI", "language": "it"}, "answers": ["mcv", "mcv"], "expected": "mcv"}
+{"id": "row-005", "group": "typical", "row": {"name": "S-GLUCOSIO", "unit": "mg/dL", "specimen": "Siero", "section": "CHIMICA CLINICA", "language": "it"}, "answers": ["glucose", "glucose"], "expected": "glucose"}
+{"id": "row-006", "group": "typical", "row": {"name": "Emoglobina Glicata (HbA1c) IFCC", "unit": "mmol/mol", "specimen": "Sangue intero", "section": "DIABETOLOGIA", "language": "it"}, "answers": ["hba1c", "hba1c"], "expected": "hba1c"}
+{"id": "row-007", "group": "typical", "row": {"name": "Sodio (Na+)", "unit": "mEq/L", "section": "ELETTROLITI", "language": "it"}, "answers": ["sodium", "sodium"], "expected": "sodium"}
+{"id": "row-008", "group": "typical", "row": {"name": "Potassiemia", "unit": "mmol/L", "specimen": "Siero", "section": "Biochimica Clinica", "language": "it"}, "answers": ["potassium", "potassium"], "expected": "potassium"}
+{"id": "row-009", "group": "typical", "row": {"name": "COLESTEROLO TOTALE", "unit": "mg/dL", "section": "ASSETTO LIPIDICO", "language": "it"}, "answers": ["cholesterol", "cholesterol"], "expected": "cholesterol"}
+{"id": "row-010", "group": "typical", "row": {"name": "Colesterolo HDL", "unit": "mg/dL", "specimen": "Siero", "section": "Profilo Lipidico", "language": "it"}, "answers": ["hdl", "hdl"], "expected": "hdl"}
+{"id": "row-011", "group": "typical", "row": {"name": "Colesterolo LDL (calcolato)", "unit": "mg/dL", "section": "LIPIDI", "language": "it"}, "answers": ["ldl-calc", "ldl-calc"], "expected": "ldl-calc"}
+{"id": "row-012", "group": "typical", "row": {"name": "P-Trigliceridi", "unit": "mg/dL", "specimen": "Plasma", "section": "CHIMICA CLINICA", "language": "it"}, "answers": ["triglycerides", "triglycerides"], "expected": "triglycerides"}
+{"id": "row-013", "group": "typical", "row": {"name": "AST (GOT)", "unit": "U/L", "section": "FUNZIONALITÀ EPATICA", "language": "it"}, "answers": ["ast", "ast"], "expected": "ast"}
+{"id": "row-014", "group": "typical", "row": {"name": "Alanina Aminotransferasi (ALT/GPT)", "unit": "U/L", "specimen": "Siero", "section": "Enzimi epatici", "language": "it"}, "answers": ["alt", "alt"], "expected": "alt"}
+{"id": "row-015", "group": "typical", "row": {"name": "Gamma-GT", "unit": "U/L", "section": "CHIMICA CLINICA", "language": "it"}, "answers": ["ggt", "ggt"], "expected": "ggt"}
+{"id": "row-016", "group": "typical", "row": {"name": "Bilirubina Totale", "unit": "mg/dL", "specimen": "Siero", "section": "Funzione Epatica", "language": "it"}, "answers": ["bilirubin-total", "bilirubin-total"], "expected": "bilirubin-total"}
+{"id": "row-017", "group": "typical", "row": {"name": "S-CREATININA", "unit": "mg/dL", "specimen": "Siero", "section": "FUNZIONALITÀ RENALE", "language": "it"}, "answers": ["creatinine", "creatinine"], "expected": "creatinine"}
+{"id": "row-018", "group": "typical", "row": {"name": "eGFR (CKD-EPI)", "unit": "mL/min/1.73m2", "section": "FUNZIONALITÀ RENALE", "language": "it"}, "answers": ["egfr-ckd-epi", "egfr-ckd-epi"], "expected": "egfr-ckd-epi"}
+{"id": "row-019", "group": "typical", "row": {"name": "Azotemia (Urea)", "unit": "mg/dL", "section": "Biochimica", "language": "it"}, "answers": ["urea", "urea"], "expected": "urea"}
+{"id": "row-020", "group": "typical", "row": {"name": "Sideremia", "unit": "ug/dL", "specimen": "Siero", "section": "ASSETTO MARZIALE", "language": "it"}, "answers": ["iron", "iron"], "expected": "iron"}
+{"id": "row-021", "group": "typical", "row": {"name": "FERRITINA", "unit": "ng/mL", "section": "Metabolismo del Ferro", "language": "it"}, "answers": ["ferritin", "ferritin"], "expected": "ferritin"}
+{"id": "row-022", "group": "typical", "row": {"name": "T.S.H. (Tireotropina)", "unit": "uUI/mL", "specimen": "Siero", "section": "ORMONI TIROIDEI", "language": "it"}, "answers": ["tsh", "tsh"], "expected": "tsh"}
+{"id": "row-023", "group": "typical", "row": {"name": "Tempo di Protrombina (INR)", "unit": "ratio", "specimen": "Plasma citrato", "section": "COAGULAZIONE", "language": "it"}, "answers": ["inr", "inr"], "expected": "inr"}
+{"id": "row-024", "group": "typical", "row": {"name": "P.C.R. (Proteina C Reattiva)", "unit": "mg/L", "section": "INDICI DI FLOGOSI", "language": "it"}, "answers": ["crp", "crp"], "expected": "crp"}
+{"id": "row-025", "group": "typical", "row": {"name": "Peso specifico", "specimen": "Urine", "section": "ESAME COMPLETO DELLE URINE", "language": "it"}, "answers": ["urine-sg", "urine-sg"], "expected": "urine-sg"}
+{"id": "row-026", "group": "hard", "row": {"name": "P-PCT", "unit": "%", "specimen": "Sangue EDTA", "section": "EMOCROMO", "language": "it"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-027", "group": "hard", "row": {"name": "PCT", "unit": "ng/mL", "specimen": "Siero", "language": "it"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-028", "group": "hard", "row": {"name": "TG", "unit": "ng/mL", "section": "MARCATORI TIROIDEI", "language": "it"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-029", "group": "hard", "row": {"name": "T.A.S. (Titolo Antistreptolisinico)", "unit": "UI/mL", "section": "SIEROLOGIA", "language": "it"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-030", "group": "hard", "row": {"name": "Albumina", "unit": "%", "section": "ELETTROFORESI PROTEICA", "language": "it"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-031", "group": "hard", "row": {"name": "Albumina", "unit": "mg/L", "specimen": "Urine", "language": "it"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-032", "group": "hard", "row": {"name": "Leucociti", "unit": "n./uL", "specimen": "Urine", "section": "ESAME SEDIMENTO URINARIO", "language": "it"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-033", "group": "hard", "row": {"name": "Sodio urinario", "unit": "mEq/24h", "language": "it"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-034", "group": "hard", "row": {"name": "Glucosio", "unit": "mg/dL", "section": "CURVA DA CARICO (OGTT) - 120'", "language": "it"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-035", "group": "hard", "row": {"name": "Beta", "unit": "%", "specimen": "Siero", "section": "PROTIDEOGRAMMA", "language": "it"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-036", "group": "hard", "row": {"name": "Beta-2", "unit": "%", "section": "ELETTROFORESI SIEROPROTEICA", "language": "it"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-037", "group": "hard", "row": {"name": "PSA", "unit": "ng/mL", "language": "it"}, "answers": ["psa", "psa"], "expected": "psa"}
+{"id": "row-038", "group": "hard", "row": {"name": "Rapporto PSA libero / totale", "unit": "%", "specimen": "Siero", "section": "MARKERS TUMORALI", "language": "it"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-039", "group": "hard", "row": {"name": "Emoglobina Glicosilata (Hb1Ac)", "unit": "%", "language": "it"}, "answers": ["hba1c", "hba1c"], "expected": "hba1c"}
+{"id": "row-040", "group": "hard", "row": {"name": "TRIGLICERDI", "unit": "mg/dL", "section": "LIPIDOGRAMMA", "language": "it"}, "answers": ["triglycerides", "triglycerides"], "expected": "triglycerides"}
+{"id": "row-041", "group": "hard", "row": {"name": "FOSFATASI ALCLINA (ALP)", "unit": "U/L", "specimen": "Siero", "section": "ENZIMI", "language": "it"}, "answers": ["alp", "alp"], "expected": "alp"}
+{"id": "row-042", "group": "hard", "row": {"name": "S-LDH", "unit": "mU/mL", "specimen": "Siero", "section": "CHIMICA", "language": "it"}, "answers": ["ldh", "ldh"], "expected": "ldh"}
+{"id": "row-043", "group": "hard", "row": {"name": "CHE (Pseudocolinesterasi)", "unit": "U/L", "section": "CHIMICA CLINICA", "language": "it"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-044", "group": "hard", "row": {"name": "APTT", "unit": "ratio", "specimen": "Plasma", "section": "EMOSTASI", "language": "it"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-045", "group": "hard", "row": {"name": "D-Dimero", "unit": "ng/mL FEU", "specimen": "Plasma citrato", "section": "COAGULAZIONE", "language": "it"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-046", "group": "hard", "row": {"name": "FT4 (Tiroxina Libera)", "unit": "pmol/L", "section": "TIROIDE", "language": "it"}, "answers": ["ft4", "ft4"], "expected": "ft4"}
+{"id": "row-047", "group": "hard", "row": {"name": "TRAb (Ab anti-recettore TSH)", "unit": "UI/L", "specimen": "Siero", "section": "AUTOIMMUNITÀ TIROIDEA", "language": "it"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-048", "group": "hard", "row": {"name": "VES (1a ora)", "unit": "mm", "specimen": "Sangue intero", "language": "it"}, "answers": ["esr", "esr"], "expected": "esr"}
+{"id": "row-049", "group": "hard", "row": {"name": "Cortisolo", "unit": "ug/dL", "section": "ORMONI", "language": "it"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-050", "group": "hard", "row": {"name": "Calcio ionizzato", "unit": "mmol/L", "section": "EMOGASANALISI", "language": "it"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-051", "group": "typical", "row": {"name": "WBC", "unit": "K/uL", "specimen": "Whole Blood", "section": "CBC WITH DIFFERENTIAL", "language": "en"}, "answers": ["leukocytes", "leukocytes"], "expected": "leukocytes"}
+{"id": "row-052", "group": "typical", "row": {"name": "Hemoglobin", "unit": "g/dL", "section": "Complete Blood Count", "language": "en"}, "answers": ["hemoglobin", "hemoglobin"], "expected": "hemoglobin"}
+{"id": "row-053", "group": "typical", "row": {"name": "Platelet count", "unit": "10*9/L", "specimen": "EDTA Blood", "section": "FULL BLOOD COUNT", "language": "en"}, "answers": ["platelets", "platelets"], "expected": "platelets"}
+{"id": "row-054", "group": "typical", "row": {"name": "RDW-CV", "unit": "%", "section": "RBC INDICES", "language": "en"}, "answers": ["rdw", "rdw"], "expected": "rdw"}
+{"id": "row-055", "group": "typical", "row": {"name": "Glucose, Fasting", "unit": "mg/dL", "specimen": "Serum", "section": "COMPREHENSIVE METABOLIC PANEL", "language": "en"}, "answers": ["glucose", "glucose"], "expected": "glucose"}
+{"id": "row-056", "group": "typical", "row": {"name": "Hemoglobin A1c", "unit": "%", "specimen": "Whole Blood", "section": "DIABETES MONITORING", "language": "en"}, "answers": ["hba1c", "hba1c"], "expected": "hba1c"}
+{"id": "row-057", "group": "typical", "row": {"name": "Potassium (K)", "unit": "mmol/L", "section": "ELECTROLYTES", "language": "en"}, "answers": ["potassium", "potassium"], "expected": "potassium"}
+{"id": "row-058", "group": "typical", "row": {"name": "Sodium", "unit": "mEq/L", "specimen": "Serum", "section": "Basic Metabolic Panel", "language": "en"}, "answers": ["sodium", "sodium"], "expected": "sodium"}
+{"id": "row-059", "group": "typical", "row": {"name": "Cholesterol, Total", "unit": "mg/dL", "section": "LIPID PANEL", "language": "en"}, "answers": ["cholesterol", "cholesterol"], "expected": "cholesterol"}
+{"id": "row-060", "group": "typical", "row": {"name": "HDL Cholesterol", "unit": "mmol/L", "specimen": "Serum", "section": "Lipids", "language": "en"}, "answers": ["hdl", "hdl"], "expected": "hdl"}
+{"id": "row-061", "group": "typical", "row": {"name": "LDL-C (Calculated)", "unit": "mg/dL", "section": "CARDIOMETABOLIC PANEL", "language": "en"}, "answers": ["ldl-calc", "ldl-calc"], "expected": "ldl-calc"}
+{"id": "row-062", "group": "typical", "row": {"name": "Triglycerides", "unit": "mg/dL", "section": "LIPID PROFILE", "language": "en"}, "answers": ["triglycerides", "triglycerides"], "expected": "triglycerides"}
+{"id": "row-063", "group": "typical", "row": {"name": "AST (SGOT)", "unit": "U/L", "specimen": "Serum", "section": "HEPATIC FUNCTION PANEL", "language": "en"}, "answers": ["ast", "ast"], "expected": "ast"}
+{"id": "row-064", "group": "typical", "row": {"name": "Alanine Transaminase (ALT)", "unit": "IU/L", "section": "Liver Function Tests", "language": "en"}, "answers": ["alt", "alt"], "expected": "alt"}
+{"id": "row-065", "group": "typical", "row": {"name": "Alkaline Phosphatase (ALP)", "unit": "U/L", "section": "LFTs", "language": "en"}, "answers": ["alp", "alp"], "expected": "alp"}
+{"id": "row-066", "group": "typical", "row": {"name": "Bilirubin, Total", "unit": "mg/dL", "specimen": "Serum", "section": "Chemistry", "language": "en"}, "answers": ["bilirubin-total", "bilirubin-total"], "expected": "bilirubin-total"}
+{"id": "row-067", "group": "typical", "row": {"name": "Creatinine", "unit": "mg/dL", "section": "RENAL PANEL", "language": "en"}, "answers": ["creatinine", "creatinine"], "expected": "creatinine"}
+{"id": "row-068", "group": "typical", "row": {"name": "BUN (Blood Urea Nitrogen)", "unit": "mg/dL", "specimen": "Serum", "section": "METABOLIC PANEL", "language": "en"}, "answers": ["urea-nitrogen", "urea-nitrogen"], "expected": "urea-nitrogen"}
+{"id": "row-069", "group": "typical", "row": {"name": "eGFR", "unit": "mL/min/1.73 m2", "section": "KIDNEY FUNCTION", "language": "en"}, "answers": ["egfr", "egfr"], "expected": "egfr"}
+{"id": "row-070", "group": "typical", "row": {"name": "Iron, Serum", "unit": "mcg/dL", "specimen": "Serum", "section": "IRON STUDIES", "language": "en"}, "answers": ["iron", "iron"], "expected": "iron"}
+{"id": "row-071", "group": "typical", "row": {"name": "Ferritin", "unit": "ng/mL", "section": "ANEMIA PANEL", "language": "en"}, "answers": ["ferritin", "ferritin"], "expected": "ferritin"}
+{"id": "row-072", "group": "typical", "row": {"name": "TSH", "unit": "mIU/L", "specimen": "Serum", "section": "THYROID FUNCTION", "language": "en"}, "answers": ["tsh", "tsh"], "expected": "tsh"}
+{"id": "row-073", "group": "typical", "row": {"name": "INR", "specimen": "Citrated Plasma", "section": "COAGULATION", "language": "en"}, "answers": ["inr", "inr"], "expected": "inr"}
+{"id": "row-074", "group": "typical", "row": {"name": "C-Reactive Protein (CRP)", "unit": "mg/dL", "section": "INFLAMMATION", "language": "en"}, "answers": ["crp", "crp"], "expected": "crp"}
+{"id": "row-075", "group": "typical", "row": {"name": "Specific Gravity", "specimen": "Urine", "section": "URINALYSIS, COMPLETE", "language": "en"}, "answers": ["urine-sg", "urine-sg"], "expected": "urine-sg"}
+{"id": "row-076", "group": "hard", "row": {"name": "Creatine", "unit": "mg/dL", "specimen": "Serum", "section": "CHEMISTRY", "language": "en"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-077", "group": "hard", "row": {"name": "PT", "unit": "sec", "section": "COAGULATION", "language": "en"}, "answers": ["pt-time", "pt-time"], "expected": "pt-time"}
+{"id": "row-078", "group": "hard", "row": {"name": "TP", "unit": "g/dL", "language": "en"}, "answers": ["protein-total", "protein-total"], "expected": "protein-total"}
+{"id": "row-079", "group": "hard", "row": {"name": "PCV", "unit": "L/L", "specimen": "Whole Blood", "section": "HEMATOLOGY", "language": "en"}, "answers": ["hematocrit", "hematocrit"], "expected": "hematocrit"}
+{"id": "row-080", "group": "hard", "row": {"name": "LD", "unit": "U/L", "section": "GENERAL CHEMISTRY", "language": "en"}, "answers": ["ldh", "ldh"], "expected": "ldh"}
+{"id": "row-081", "group": "hard", "row": {"name": "hs-CRP", "unit": "mg/L", "specimen": "Serum", "section": "CARDIOVASCULAR RISK", "language": "en"}, "answers": ["hs-crp", "hs-crp"], "expected": "hs-crp"}
+{"id": "row-082", "group": "hard", "row": {"name": "Protein, Total", "unit": "mg/24h", "specimen": "Urine, 24 Hr", "language": "en"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-083", "group": "hard", "row": {"name": "Albumin/Creatinine Ratio", "unit": "mg/g", "specimen": "Random Urine", "language": "en"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-084", "group": "hard", "row": {"name": "RBC", "unit": "/HPF", "specimen": "Urine", "section": "URINE MICROSCOPY", "language": "en"}, "answers": ["urine-sediment-rbc", "urine-sediment-rbc"], "expected": "urine-sediment-rbc"}
+{"id": "row-085", "group": "hard", "row": {"name": "Osmolality", "unit": "mOsm/kg", "language": "en"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-086", "group": "hard", "row": {"name": "Amylase", "unit": "U/L", "specimen": "Urine", "language": "en"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-087", "group": "hard", "row": {"name": "hCG, Total", "unit": "mIU/mL", "specimen": "Serum", "section": "ENDOCRINOLOGY", "language": "en"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-088", "group": "hard", "row": {"name": "CA", "unit": "mg/dL", "language": "en"}, "answers": ["abstain", "calcium"], "expected": "excluded"}
+{"id": "row-089", "group": "hard", "row": {"name": "P", "unit": "mmol/L", "specimen": "Serum", "section": "BONE PROFILE", "language": "en"}, "answers": ["phosphate", "phosphate"], "expected": "phosphate"}
+{"id": "row-090", "group": "hard", "row": {"name": "ALP", "unit": "ukat/L", "section": "BIOCHEMISTRY", "language": "en"}, "answers": ["alp", "alp"], "expected": "alp"}
+{"id": "row-091", "group": "hard", "row": {"name": "eGFRcr-cys", "unit": "mL/min/1.73m2", "section": "RENAL FUNCTION", "language": "en"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-092", "group": "hard", "row": {"name": "Folate, RBC", "unit": "ng/mL", "specimen": "Whole Blood", "section": "HEMATINICS", "language": "en"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-093", "group": "hard", "row": {"name": "TIBC", "unit": "umol/L", "specimen": "Serum", "section": "IRON PROFILE", "language": "en"}, "answers": ["tibc", "tibc"], "expected": "tibc"}
+{"id": "row-094", "group": "hard", "row": {"name": "Thyroid Peroxidase Ab", "unit": "kIU/L", "section": "AUTOIMMUNE", "language": "en"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-095", "group": "hard", "row": {"name": "Alkaline Phospatase", "unit": "U/L", "section": "LIVER PANEL", "language": "en"}, "answers": ["alp", "alp"], "expected": "alp"}
+{"id": "row-096", "group": "hard", "row": {"name": "Bilirubin, Dirct", "unit": "mg/dL", "specimen": "Serum", "section": "HEPATIC", "language": "en"}, "answers": ["bilirubin-direct", "bilirubin-direct"], "expected": "bilirubin-direct"}
+{"id": "row-097", "group": "hard", "row": {"name": "Hemoglobn A1c", "unit": "mmol/mol", "language": "en"}, "answers": ["hba1c", "hba1c"], "expected": "hba1c"}
+{"id": "row-098", "group": "hard", "row": {"name": "Lp(a)", "unit": "nmol/L", "specimen": "Serum", "section": "LIPIDOLOGY", "language": "en"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-099", "group": "hard", "row": {"name": "Kappa Free Light Chain", "unit": "mg/L", "specimen": "Serum", "section": "SERUM PROTEIN STUDIES", "language": "en"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
+{"id": "row-100", "group": "hard", "row": {"name": "Potassium", "unit": "mmol/24h", "language": "en"}, "answers": ["abstain", "abstain"], "expected": "abstain"}
