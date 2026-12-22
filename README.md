@@ -77,4 +77,10 @@ pip install "lab-normaliser @ git+https://github.com/ondevice-med-ai/lab-normali
 - **No clinician has reviewed the table yet.** Open questions are glucose in serum, plasma and capillary blood, fasting glucose, hormones and tumour markers measured with different methods. Clinicians can answer in an issue, without writing code.
 - Recognising a test does not make two values comparable. That also depends on the laboratory and the method.
 
+## Contact
+
+Questions or ideas: [matteo.lai.97@gmail.com](mailto:matteo.lai.97@gmail.com). For errors and proposals, please open an issue, so that others can see it. **Never send patient data**, by email or in an issue.
+
+---
+
 This is research, not a medical device. The shared [rules](https://github.com/ondevice-med-ai/methodology/blob/main/RULES.md) apply. Code is under [Apache-2.0](LICENSE), the table, cases and text under [CC BY 4.0](LICENSES/CC-BY-4.0.txt).
