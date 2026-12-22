@@ -32,7 +32,7 @@ Two rows are the same test when all of these match:
 
 Open a **Wrong or missing test** issue. Write only the printed name, unit, specimen and section title. Never add results, dates, names or a picture of the report.
 
-A maintainer checks the report and the right answer. The `accepted` label then opens a pull request with the new case. The maintainer closes and reopens it to start the automatic check.
+A maintainer checks the report and the right answer. The `accepted` label then prepares the new case, and the maintainer opens a pull request with it.
 
 ## Improve it
 
