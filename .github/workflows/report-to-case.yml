@@ -1,0 +1,37 @@
+# A maintainer reviews a report and adds the "accepted" label: this opens a pull request with the new case.
+name: report to case
+on:
+  issues:
+    types: [labeled]
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+jobs:
+  case:
+    if: github.event.label.name == 'accepted'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NUMBER: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - env:
+          BODY: ${{ github.event.issue.body }}
+        run: printf '%s' "$BODY" > "$RUNNER_TEMP/issue.md"
+      - run: |
+          if ! python issue_to_case.py --number "$NUMBER" --body "$RUNNER_TEMP/issue.md" --write > "$RUNNER_TEMP/case.txt"; then
+            gh issue comment "$NUMBER" --body-file "$RUNNER_TEMP/case.txt"
+            exit 1
+          fi
+          { echo "Adds the case from #$NUMBER. The normaliser is unchanged."; echo; python check.py; python -m unittest discover tests 2>&1 | tail -n 1; } > "$RUNNER_TEMP/pr.md"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C "case/report-$NUMBER"
+          git commit -am "Add case from report #$NUMBER"
+          git push --force origin "case/report-$NUMBER"
+          gh pr create --title "Add case from report #$NUMBER" --body-file "$RUNNER_TEMP/pr.md" --head "case/report-$NUMBER" \
+            || gh pr view "case/report-$NUMBER"

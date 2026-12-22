@@ -1,0 +1,153 @@
+{"id": "seed-001", "source": "seed", "row": {"name": "Glicemia", "unit": "mg/dL", "language": "it"}, "expected": "glucose"}
+{"id": "seed-002", "source": "seed", "row": {"name": "GLUCOSIO", "unit": "mmol/L", "section": "Chimica clinica", "language": "it"}, "expected": "glucose"}
+{"id": "seed-003", "source": "seed", "row": {"name": "Glucosio", "unit": "mg/dL", "section": "Esame urine", "language": "it"}, "expected": "urine-glucose"}
+{"id": "seed-004", "source": "seed", "row": {"name": "Glucosio", "unit": "mg/dL", "language": "it"}, "expected": null, "why": "Measured in blood and in urine, and the row does not say which."}
+{"id": "seed-005", "source": "seed", "row": {"name": "Leucociti", "unit": "10^3/µL", "language": "it"}, "expected": "leukocytes"}
+{"id": "seed-006", "source": "seed", "row": {"name": "Globuli bianchi (WBC)", "unit": "x10^3/mmc", "language": "it"}, "expected": "leukocytes"}
+{"id": "seed-007", "source": "seed", "row": {"name": "Leucociti", "unit": "/campo", "section": "Sedimento urinario", "language": "it"}, "expected": "urine-sediment-wbc"}
+{"id": "seed-008", "source": "seed", "row": {"name": "Emoglobina", "unit": "g/dL", "language": "it"}, "expected": "hemoglobin"}
+{"id": "seed-009", "source": "seed", "row": {"name": "Emoglobina glicata", "unit": "%", "language": "it"}, "expected": "hba1c"}
+{"id": "seed-010", "source": "seed", "row": {"name": "HbA1c", "unit": "mmol/mol", "language": "it"}, "expected": "hba1c"}
+{"id": "seed-011", "source": "seed", "row": {"name": "Emoglobina", "section": "Esame chimico-fisico delle urine", "language": "it"}, "expected": "urine-blood"}
+{"id": "seed-012", "source": "seed", "row": {"name": "Neutrofili", "unit": "%", "language": "it"}, "expected": "neutrophils-percent", "why": "The unit tells the share from the count."}
+{"id": "seed-013", "source": "seed", "row": {"name": "Neutrofili", "unit": "10^3/µL", "language": "it"}, "expected": "neutrophils-count", "why": "The unit tells the count from the share."}
+{"id": "seed-014", "source": "seed", "row": {"name": "Linfociti %", "unit": "%", "language": "it"}, "expected": "lymphocytes-percent"}
+{"id": "seed-015", "source": "seed", "row": {"name": "Linfociti %", "unit": "10^3/µL", "language": "it"}, "expected": null, "why": "The name and the unit contradict each other."}
+{"id": "seed-016", "source": "seed", "row": {"name": "Calcio", "unit": "mg/dL", "language": "it", "specimen": "siero"}, "expected": "calcium"}
+{"id": "seed-017", "source": "seed", "row": {"name": "Calcio (ionizzato)", "unit": "mmol/L", "language": "it"}, "expected": null, "why": "Ionised calcium is a different test and is not in the table."}
+{"id": "seed-018", "source": "seed", "row": {"name": "Calcio ionizzato", "unit": "mmol/L", "language": "it"}, "expected": null, "why": "Ionised calcium is a different test and is not in the table."}
+{"id": "seed-019", "source": "seed", "row": {"name": "Colesterolo (VLDL)", "unit": "mg/dL", "language": "it"}, "expected": null, "why": "VLDL is not total cholesterol."}
+{"id": "seed-020", "source": "seed", "row": {"name": "Colesterolo totale", "unit": "mg/dL", "language": "it"}, "expected": "cholesterol"}
+{"id": "seed-021", "source": "seed", "row": {"name": "Colesterolo HDL", "unit": "mg/dL", "language": "it"}, "expected": "hdl"}
+{"id": "seed-022", "source": "seed", "row": {"name": "LDL (calcolato)", "unit": "mg/dL", "language": "it"}, "expected": "ldl-calc"}
+{"id": "seed-023", "source": "seed", "row": {"name": "Colesterolo LDL diretto", "unit": "mg/dL", "language": "it"}, "expected": "ldl-direct"}
+{"id": "seed-024", "source": "seed", "row": {"name": "Bilirubina (diretta)", "unit": "mg/dL", "language": "it"}, "expected": "bilirubin-direct"}
+{"id": "seed-025", "source": "seed", "row": {"name": "Bilirubina totale", "unit": "mg/dL", "language": "it"}, "expected": "bilirubin-total"}
+{"id": "seed-026", "source": "seed", "row": {"name": "PSA libero", "unit": "ng/mL", "language": "it"}, "expected": "psa-free"}
+{"id": "seed-027", "source": "seed", "row": {"name": "PSA totale", "unit": "ng/mL", "language": "it"}, "expected": "psa"}
+{"id": "seed-028", "source": "seed", "row": {"name": "PSA libero/totale", "unit": "%", "language": "it"}, "expected": null, "why": "A ratio, not one of the two tests."}
+{"id": "seed-029", "source": "seed", "row": {"name": "GOT/AST", "unit": "U/L", "language": "it"}, "expected": "ast"}
+{"id": "seed-030", "source": "seed", "row": {"name": "ALT (GPT)", "unit": "UI/L", "language": "it"}, "expected": "alt"}
+{"id": "seed-031", "source": "seed", "row": {"name": "Gamma-GT", "unit": "U/L", "language": "it"}, "expected": "ggt"}
+{"id": "seed-032", "source": "seed", "row": {"name": "PCR", "unit": "mg/L", "language": "it"}, "expected": "crp"}
+{"id": "seed-033", "source": "seed", "row": {"name": "PCR", "language": "it"}, "expected": null, "why": "Without a unit this may be C-reactive protein or a molecular test."}
+{"id": "seed-034", "source": "seed", "row": {"name": "P.C.R.", "unit": "mg/dL", "language": "it"}, "expected": "crp"}
+{"id": "seed-035", "source": "seed", "row": {"name": "V.E.S.", "unit": "mm/h", "language": "it"}, "expected": "esr"}
+{"id": "seed-036", "source": "seed", "row": {"name": "Azotemia", "unit": "mg/dL", "language": "it"}, "expected": null, "why": "Used for both urea and urea nitrogen."}
+{"id": "seed-037", "source": "seed", "row": {"name": "Urea", "unit": "mg/dL", "language": "it", "specimen": "siero"}, "expected": "urea"}
+{"id": "seed-038", "source": "seed", "row": {"name": "Azoto ureico", "unit": "mg/dL", "language": "it"}, "expected": "urea-nitrogen"}
+{"id": "seed-039", "source": "seed", "row": {"name": "Creatinina", "unit": "mg/dL", "language": "it", "specimen": "siero"}, "expected": "creatinine"}
+{"id": "seed-040", "source": "seed", "row": {"name": "Creatinina", "unit": "mg/dL", "specimen": "urine", "language": "it"}, "expected": null, "why": "Urine creatinine is not in the table."}
+{"id": "seed-041", "source": "seed", "row": {"name": "Clearance della creatinina", "unit": "mL/min", "language": "it"}, "expected": null, "why": "Not an estimated filtration rate from blood creatinine alone."}
+{"id": "seed-042", "source": "seed", "row": {"name": "Tempo di protrombina", "unit": "sec", "language": "it"}, "expected": "pt-time"}
+{"id": "seed-043", "source": "seed", "row": {"name": "Attività protrombinica", "unit": "%", "language": "it"}, "expected": "pt-percent"}
+{"id": "seed-044", "source": "seed", "row": {"name": "INR", "language": "it"}, "expected": "inr"}
+{"id": "seed-045", "source": "seed", "row": {"name": "Vitamina D (25-OH)", "unit": "ng/mL", "language": "it"}, "expected": "vitamin-d"}
+{"id": "seed-046", "source": "seed", "row": {"name": "Vitamina D", "unit": "pg/mL", "language": "it"}, "expected": null, "why": "The unit points to 1,25-OH vitamin D, a different test."}
+{"id": "seed-047", "source": "seed", "row": {"name": "Leucocituria", "language": "it"}, "expected": null, "why": "White cells or leukocyte esterase."}
+{"id": "seed-048", "source": "seed", "row": {"name": "Proteine totali", "unit": "g/dL", "language": "it"}, "expected": "protein-total"}
+{"id": "seed-049", "source": "seed", "row": {"name": "Proteine", "unit": "mg/24h", "section": "Urine delle 24 ore", "language": "it"}, "expected": null, "why": "A 24-hour excretion is not a concentration."}
+{"id": "seed-050", "source": "seed", "row": {"name": "Glucosio", "unit": "mg/dL", "specimen": "liquor", "language": "it"}, "expected": null, "why": "Cerebrospinal fluid is not blood."}
+{"id": "seed-051", "source": "seed", "row": {"name": "Glucosio (dopo carico 120')", "unit": "mg/dL", "language": "it"}, "expected": null, "why": "A load test is not a plain glucose."}
+{"id": "seed-052", "source": "seed", "row": {"name": "eGFR (CKD-EPI)", "unit": "mL/min/1,73m2", "language": "it"}, "expected": "egfr-ckd-epi"}
+{"id": "seed-053", "source": "seed", "row": {"name": "Glucose", "unit": "mg/dL", "specimen": "serum", "language": "en"}, "expected": "glucose"}
+{"id": "seed-054", "source": "seed", "row": {"name": "Blood glucose", "unit": "mmol/L", "language": "en"}, "expected": "glucose"}
+{"id": "seed-055", "source": "seed", "row": {"name": "Glucose", "section": "Urinalysis dipstick", "language": "en"}, "expected": "urine-glucose-strip"}
+{"id": "seed-056", "source": "seed", "row": {"name": "Glucose", "unit": "mg/dL", "language": "en"}, "expected": null, "why": "Measured in blood and in urine, and the row does not say which."}
+{"id": "seed-057", "source": "seed", "row": {"name": "WBC", "unit": "10^3/uL", "language": "en"}, "expected": "leukocytes"}
+{"id": "seed-058", "source": "seed", "row": {"name": "White Cell Count", "unit": "x10^9/L", "language": "en"}, "expected": "leukocytes"}
+{"id": "seed-059", "source": "seed", "row": {"name": "WBC", "unit": "/HPF", "section": "Urine microscopy", "language": "en"}, "expected": "urine-sediment-wbc"}
+{"id": "seed-060", "source": "seed", "row": {"name": "Hgb", "unit": "g/L", "language": "en"}, "expected": "hemoglobin"}
+{"id": "seed-061", "source": "seed", "row": {"name": "Hct", "unit": "L/L", "language": "en"}, "expected": "hematocrit"}
+{"id": "seed-062", "source": "seed", "row": {"name": "Platelets", "unit": "K/uL", "language": "en"}, "expected": "platelets"}
+{"id": "seed-063", "source": "seed", "row": {"name": "Neutrophils", "unit": "%", "language": "en"}, "expected": "neutrophils-percent", "why": "The unit tells the share from the count."}
+{"id": "seed-064", "source": "seed", "row": {"name": "Absolute Neutrophils", "unit": "K/uL", "language": "en"}, "expected": "neutrophils-count"}
+{"id": "seed-065", "source": "seed", "row": {"name": "Calcium", "unit": "mg/dL", "language": "en", "specimen": "serum"}, "expected": "calcium"}
+{"id": "seed-066", "source": "seed", "row": {"name": "Calcium (ionized)", "unit": "mmol/L", "language": "en"}, "expected": null, "why": "Ionised calcium is a different test and is not in the table."}
+{"id": "seed-067", "source": "seed", "row": {"name": "Cholesterol, HDL", "unit": "mg/dL", "language": "en"}, "expected": "hdl"}
+{"id": "seed-068", "source": "seed", "row": {"name": "LDL Cholesterol (calculated)", "unit": "mg/dL", "language": "en"}, "expected": "ldl-calc"}
+{"id": "seed-069", "source": "seed", "row": {"name": "VLDL Cholesterol", "unit": "mg/dL", "language": "en"}, "expected": null, "why": "VLDL is not in the table."}
+{"id": "seed-070", "source": "seed", "row": {"name": "Non-HDL Cholesterol", "unit": "mg/dL", "language": "en"}, "expected": "non-hdl"}
+{"id": "seed-071", "source": "seed", "row": {"name": "BUN", "unit": "mg/dL", "language": "en"}, "expected": "urea-nitrogen"}
+{"id": "seed-072", "source": "seed", "row": {"name": "Urea", "unit": "mmol/L", "language": "en", "specimen": "serum"}, "expected": "urea"}
+{"id": "seed-073", "source": "seed", "row": {"name": "AST (SGOT)", "unit": "IU/L", "language": "en"}, "expected": "ast"}
+{"id": "seed-074", "source": "seed", "row": {"name": "AST/ALT", "language": "en"}, "expected": null, "why": "A ratio of two tests."}
+{"id": "seed-075", "source": "seed", "row": {"name": "Alkaline phosphatase", "unit": "U/L", "language": "en"}, "expected": "alp"}
+{"id": "seed-076", "source": "seed", "row": {"name": "Bilirubin, direct", "unit": "mg/dL", "language": "en"}, "expected": "bilirubin-direct"}
+{"id": "seed-077", "source": "seed", "row": {"name": "Total bilirubin", "unit": "µmol/L", "language": "en"}, "expected": "bilirubin-total"}
+{"id": "seed-078", "source": "seed", "row": {"name": "C-reactive protein", "unit": "mg/L", "language": "en"}, "expected": "crp"}
+{"id": "seed-079", "source": "seed", "row": {"name": "hs-CRP", "unit": "mg/L", "language": "en"}, "expected": "hs-crp"}
+{"id": "seed-080", "source": "seed", "row": {"name": "PCR", "language": "en"}, "expected": null, "why": "In English usually a molecular test."}
+{"id": "seed-081", "source": "seed", "row": {"name": "PT", "unit": "s", "language": "en"}, "expected": "pt-time"}
+{"id": "seed-082", "source": "seed", "row": {"name": "PT", "unit": "%", "language": "en"}, "expected": "pt-percent"}
+{"id": "seed-083", "source": "seed", "row": {"name": "PT/INR", "language": "en"}, "expected": null, "why": "Names two tests."}
+{"id": "seed-084", "source": "seed", "row": {"name": "Free T4", "unit": "ng/dL", "language": "en"}, "expected": "ft4"}
+{"id": "seed-085", "source": "seed", "row": {"name": "T4", "unit": "µg/dL", "language": "en"}, "expected": null, "why": "Total T4 is not in the table."}
+{"id": "seed-086", "source": "seed", "row": {"name": "TSH", "unit": "mIU/L", "language": "en"}, "expected": "tsh"}
+{"id": "seed-087", "source": "seed", "row": {"name": "TSH receptor antibodies", "unit": "IU/L", "language": "en"}, "expected": null, "why": "An antibody, not the hormone."}
+{"id": "seed-088", "source": "seed", "row": {"name": "Free PSA", "unit": "ng/mL", "language": "en"}, "expected": "psa-free"}
+{"id": "seed-089", "source": "seed", "row": {"name": "PSA", "unit": "ng/mL", "language": "en"}, "expected": "psa"}
+{"id": "seed-090", "source": "seed", "row": {"name": "1,25-dihydroxyvitamin D", "unit": "pg/mL", "language": "en"}, "expected": null, "why": "Not the 25-OH form."}
+{"id": "seed-091", "source": "seed", "row": {"name": "Creatinine", "unit": "mg/dL", "language": "en", "specimen": "serum"}, "expected": "creatinine"}
+{"id": "seed-092", "source": "seed", "row": {"name": "Albumin/creatinine ratio", "unit": "mg/g", "language": "en"}, "expected": null, "why": "A ratio is a different test."}
+{"id": "seed-093", "source": "seed", "row": {"name": "Albumin", "unit": "g/dL", "language": "en", "specimen": "serum"}, "expected": "albumin"}
+{"id": "seed-094", "source": "seed", "row": {"name": "Albumin", "unit": "mg/L", "specimen": "urine", "language": "en"}, "expected": null, "why": "Urine albumin is not in the table."}
+{"id": "seed-095", "source": "seed", "row": {"name": "eGFR", "unit": "mL/min/1.73m2", "language": "en"}, "expected": "egfr"}
+{"id": "seed-096", "source": "seed", "row": {"name": "eGFR (MDRD)", "unit": "mL/min/1.73m2", "language": "en"}, "expected": "egfr-mdrd"}
+{"id": "seed-097", "source": "seed", "row": {"name": "Iron", "unit": "µg/dL", "language": "en"}, "expected": "iron"}
+{"id": "seed-098", "source": "seed", "row": {"name": "TIBC", "unit": "µg/dL", "language": "en"}, "expected": "tibc"}
+{"id": "seed-099", "source": "seed", "row": {"name": "Ferritin", "unit": "ng/mL", "language": "en"}, "expected": "ferritin"}
+{"id": "seed-100", "source": "seed", "row": {"name": "Xylotine", "unit": "mg/dL", "language": "en"}, "expected": null, "why": "An invented name."}
+{"id": "seed-101", "source": "seed", "row": {"name": "Troponin I", "unit": "ng/L", "language": "en"}, "expected": null, "why": "Not in the table."}
+{"id": "seed-102", "source": "seed", "row": {"name": "Sodium", "unit": "mmol/L", "language": "en", "specimen": "serum"}, "expected": "sodium"}
+{"id": "seed-103", "source": "seed", "row": {"name": "Potassium", "unit": "mmol/L", "language": "en", "specimen": "serum"}, "expected": "potassium"}
+{"id": "seed-104", "source": "seed", "row": {"name": "Urine sodium", "unit": "mmol/L", "language": "en"}, "expected": null, "why": "Urine sodium is not in the table."}
+{"id": "seed-105", "source": "seed", "row": {"name": "WBC", "unit": "10^3/µL"}, "expected": "leukocytes", "why": "English acronym, language unknown."}
+{"id": "seed-106", "source": "seed", "row": {"name": "PCR", "unit": "mg/L"}, "expected": "crp", "why": "The unit settles it whatever the language."}
+{"id": "seed-107", "source": "seed", "row": {"name": "TP", "unit": "%"}, "expected": "pt-percent", "why": "French reports print prothrombin activity this way."}
+{"id": "seed-108", "source": "seed", "row": {"name": "TP", "unit": "g/dL"}, "expected": null, "why": "Probably total protein, but the abbreviation is not certain."}
+{"id": "seed-109", "source": "seed", "row": {"name": "U-Creatinina", "unit": "mg/dL", "language": "it"}, "expected": null, "why": "The urine test is not in the table, and it must not become the blood one."}
+{"id": "seed-110", "source": "seed", "row": {"name": "Creatinine (U)", "unit": "mg/dL", "language": "en"}, "expected": null, "why": "The urine test is not in the table, and it must not become the blood one."}
+{"id": "seed-111", "source": "seed", "row": {"name": "U-Albumin", "unit": "mg/L", "language": "en"}, "expected": null, "why": "The urine test is not in the table, and it must not become the blood one."}
+{"id": "seed-112", "source": "seed", "row": {"name": "S-Albumin", "unit": "g/L", "language": "en"}, "expected": "albumin"}
+{"id": "seed-113", "source": "seed", "row": {"name": "Glucosio urinario", "unit": "mg/dL", "section": "Chimica clinica", "language": "it"}, "expected": "urine-glucose"}
+{"id": "seed-114", "source": "seed", "row": {"name": "Urinary glucose", "unit": "mg/dL", "section": "Clinical chemistry", "language": "en"}, "expected": "urine-glucose"}
+{"id": "seed-115", "source": "seed", "row": {"name": "Urine sodium", "unit": "mmol/L", "section": "Clinical chemistry", "language": "en"}, "expected": null, "why": "The urine test is not in the table, and it must not become the blood one."}
+{"id": "seed-116", "source": "seed", "row": {"name": "Sodium (urines)", "unit": "mmol/L", "section": "Biochimie", "language": "fr"}, "expected": null, "why": "The urine test is not in the table, and it must not become the blood one."}
+{"id": "seed-117", "source": "seed", "row": {"name": "Sodio (orina)", "unit": "mmol/L", "section": "Bioquímica", "language": "es"}, "expected": null, "why": "The urine test is not in the table, and it must not become the blood one."}
+{"id": "seed-118", "source": "seed", "row": {"name": "Ca++", "unit": "mmol/L", "specimen": "siero", "language": "it"}, "expected": null, "why": "Usually ionised calcium, which is not in the table."}
+{"id": "seed-119", "source": "seed", "row": {"name": "Na+", "unit": "mmol/L", "specimen": "siero", "language": "it"}, "expected": "sodium"}
+{"id": "seed-120", "source": "seed", "row": {"name": "Glicemia", "unit": "mg/dL", "specimen": "plasma", "section": "Curva da carico 120 min", "language": "it"}, "expected": null, "why": "A load test is not a plain glucose."}
+{"id": "seed-121", "source": "seed", "row": {"name": "Protein", "unit": "mg/dL", "specimen": "24-hour urine", "language": "en"}, "expected": null, "why": "A 24-hour collection is not a spot sample."}
+{"id": "seed-122", "source": "seed", "row": {"name": "Proteine", "unit": "mg/dL", "specimen": "urine delle 24 ore", "language": "it"}, "expected": null, "why": "A 24-hour collection is not a spot sample."}
+{"id": "seed-123", "source": "seed", "row": {"name": "Glucosa", "unit": "mg/dL", "specimen": "orina de 24 horas", "language": "es"}, "expected": null, "why": "A 24-hour collection is not a spot sample."}
+{"id": "seed-124", "source": "seed", "row": {"name": "Protéines", "unit": "mg/dL", "specimen": "urines des 24 heures", "language": "fr"}, "expected": null, "why": "A 24-hour collection is not a spot sample."}
+{"id": "seed-125", "source": "seed", "row": {"name": "Glucose", "unit": "mg/dL", "specimen": "urine", "section": "Dipstick", "language": "en"}, "expected": "urine-glucose-strip", "why": "A strip may print a unit too."}
+{"id": "seed-126", "source": "seed", "row": {"name": "Protéines", "unit": "g/L", "section": "Bandelette urinaire", "language": "fr"}, "expected": "urine-protein-strip", "why": "A strip may print a unit too."}
+{"id": "seed-127", "source": "seed", "row": {"name": "Glucosio", "unit": "mg/dL", "section": "Esame chimico-fisico delle urine", "language": "it"}, "expected": null, "why": "The section may hold strip results or measured ones."}
+{"id": "seed-128", "source": "seed", "row": {"name": "PSA", "unit": "ng/mL", "specimen": "sérum", "section": "PSA libre", "language": "fr"}, "expected": "psa-free", "why": "The section completes the name."}
+{"id": "seed-129", "source": "seed", "row": {"name": "LDL", "unit": "mg/dL", "specimen": "suero", "section": "LDL calculado", "language": "es"}, "expected": "ldl-calc", "why": "The section completes the name."}
+{"id": "seed-130", "source": "seed", "row": {"name": "Bilirubina diretta", "unit": "mg/dL", "section": "Bilirubina", "language": "it"}, "expected": "bilirubin-direct"}
+{"id": "seed-131", "source": "seed", "row": {"name": "Bilirubina", "unit": "mg/dL", "language": "it"}, "expected": "bilirubin-total"}
+{"id": "seed-132", "source": "seed", "row": {"name": "WBC", "unit": "/µL", "language": "en"}, "expected": null, "why": "Blood or urine sediment."}
+{"id": "seed-133", "source": "seed", "row": {"name": "WBC", "unit": "/µL", "section": "Hematology", "language": "en"}, "expected": "leukocytes"}
+{"id": "seed-134", "source": "seed", "row": {"name": "Hb S", "unit": "g/dL", "language": "en"}, "expected": null, "why": "Sickle haemoglobin is a different test."}
+{"id": "seed-135", "source": "seed", "row": {"name": "Glucose", "unit": "mg/dL", "specimen": "capillary blood", "language": "en"}, "expected": null, "why": "Whether capillary and plasma glucose match is an open question."}
+{"id": "seed-136", "source": "seed", "row": {"name": "NEUT%", "unit": "%", "language": "en"}, "expected": "neutrophils-percent"}
+{"id": "seed-137", "source": "seed", "row": {"name": "LYM#", "unit": "K/uL", "language": "en"}, "expected": "lymphocytes-count"}
+{"id": "seed-138", "source": "seed", "row": {"name": "Neutrofili assoluti", "unit": "10^3/µL", "language": "it"}, "expected": "neutrophils-count"}
+{"id": "seed-139", "source": "seed", "row": {"name": "TSH", "unit": "uU/mL", "language": "en"}, "expected": "tsh"}
+{"id": "seed-140", "source": "seed", "row": {"name": "INR", "unit": "ratio", "language": "en"}, "expected": "inr"}
+{"id": "seed-141", "source": "seed", "row": {"name": "Filtrato glomerulare (CKD-EPI)", "unit": "mL/min/1.73m2", "language": "it"}, "expected": "egfr-ckd-epi"}
+{"id": "seed-142", "source": "seed", "row": {"name": "eGFR", "unit": "mL/min", "language": "en"}, "expected": null, "why": "Without adjustment for body size it is a different quantity."}
+{"id": "seed-143", "source": "seed", "row": {"name": "LDL Cholesterol (Direct)", "unit": "mg/dL", "language": "en"}, "expected": "ldl-direct"}
+{"id": "seed-144", "source": "seed", "row": {"name": "Natriemia", "unit": "mmol/L", "specimen": "siero", "language": "it"}, "expected": "sodium"}
+{"id": "seed-145", "source": "seed", "row": {"name": "C-HDL", "unit": "mg/dL", "language": "it"}, "expected": "hdl"}
+{"id": "seed-146", "source": "seed", "row": {"name": "Glycémie", "unit": "g/L", "language": "fr"}, "expected": "glucose"}
+{"id": "seed-147", "source": "seed", "row": {"name": "Hématies", "unit": "T/L", "language": "fr"}, "expected": "erythrocytes"}
+{"id": "seed-148", "source": "seed", "row": {"name": "TP", "unit": "%", "language": "fr"}, "expected": "pt-percent"}
+{"id": "seed-149", "source": "seed", "row": {"name": "Glucosa (orina)", "unit": "mg/dL", "section": "Bioquímica", "language": "es"}, "expected": "urine-glucose"}
+{"id": "seed-150", "source": "seed", "row": {"name": "Hematíes", "unit": "10^6/µL", "language": "es"}, "expected": "erythrocytes"}
+{"id": "seed-151", "source": "seed", "row": {"name": "VSG", "unit": "mm/h", "language": "es"}, "expected": "esr"}
+{"id": "seed-152", "source": "seed", "row": {"name": "Red Blood Cells", "unit": "/HPF", "section": "Urine microscopy", "language": "en"}, "expected": "urine-sediment-rbc"}
+{"id": "seed-153", "source": "seed", "row": {"name": "Blood", "section": "Urinalysis", "language": "en"}, "expected": "urine-blood"}
