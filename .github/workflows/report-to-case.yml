@@ -1,4 +1,5 @@
-# A maintainer reviews a report and adds the "accepted" label: this opens a pull request with the new case.
+# A maintainer reviews a report and adds the "accepted" label: this prepares a branch with the
+# new case and replies with a link. The maintainer opens the pull request, which starts the check.
 name: report to case
 on:
   issues:
@@ -6,7 +7,6 @@ on:
 permissions:
   contents: write
   issues: write
-  pull-requests: write
 jobs:
   case:
     if: github.event.label.name == 'accepted'
@@ -33,5 +33,5 @@ jobs:
           git switch -C "case/report-$NUMBER"
           git commit -am "Add case from report #$NUMBER"
           git push --force origin "case/report-$NUMBER"
-          gh pr create --title "Add case from report #$NUMBER" --body-file "$RUNNER_TEMP/pr.md" --head "case/report-$NUMBER" \
-            || gh pr view "case/report-$NUMBER"
+          echo "[Open the pull request](https://github.com/$GITHUB_REPOSITORY/compare/main...case/report-$NUMBER?expand=1)" >> "$RUNNER_TEMP/pr.md"
+          gh issue comment "$NUMBER" --body-file "$RUNNER_TEMP/pr.md"
