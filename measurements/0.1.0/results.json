@@ -1,0 +1,276 @@
+{
+  "version": "0.1.0",
+  "excluded": [
+    "row-088"
+  ],
+  "all": {
+    "rows": 99,
+    "wrong_test": 0,
+    "in_table": 69,
+    "recognised": 51,
+    "missed": 18,
+    "should_abstain": 30,
+    "abstained": 30
+  },
+  "wrong_test_upper_95": 0.0298,
+  "language=en": {
+    "rows": 49,
+    "wrong_test": 0,
+    "in_table": 37,
+    "recognised": 28,
+    "missed": 9,
+    "should_abstain": 12,
+    "abstained": 12
+  },
+  "language=it": {
+    "rows": 50,
+    "wrong_test": 0,
+    "in_table": 32,
+    "recognised": 23,
+    "missed": 9,
+    "should_abstain": 18,
+    "abstained": 18
+  },
+  "group=hard": {
+    "rows": 49,
+    "wrong_test": 0,
+    "in_table": 19,
+    "recognised": 8,
+    "missed": 11,
+    "should_abstain": 30,
+    "abstained": 30
+  },
+  "group=typical": {
+    "rows": 50,
+    "wrong_test": 0,
+    "in_table": 50,
+    "recognised": 43,
+    "missed": 7,
+    "should_abstain": 0,
+    "abstained": 0
+  },
+  "errors": [
+    {
+      "id": "row-006",
+      "row": {
+        "name": "Emoglobina Glicata (HbA1c) IFCC",
+        "unit": "mmol/mol",
+        "specimen": "Sangue intero",
+        "section": "DIABETOLOGIA",
+        "language": "it"
+      },
+      "expected": "hba1c",
+      "answer": "abstain",
+      "kind": "missed"
+    },
+    {
+      "id": "row-008",
+      "row": {
+        "name": "Potassiemia",
+        "unit": "mmol/L",
+        "specimen": "Siero",
+        "section": "Biochimica Clinica",
+        "language": "it"
+      },
+      "expected": "potassium",
+      "answer": "abstain",
+      "kind": "missed"
+    },
+    {
+      "id": "row-019",
+      "row": {
+        "name": "Azotemia (Urea)",
+        "unit": "mg/dL",
+        "section": "Biochimica",
+        "language": "it"
+      },
+      "expected": "urea",
+      "answer": "abstain",
+      "kind": "missed"
+    },
+    {
+      "id": "row-023",
+      "row": {
+        "name": "Tempo di Protrombina (INR)",
+        "unit": "ratio",
+        "specimen": "Plasma citrato",
+        "section": "COAGULAZIONE",
+        "language": "it"
+      },
+      "expected": "inr",
+      "answer": "abstain",
+      "kind": "missed"
+    },
+    {
+      "id": "row-039",
+      "row": {
+        "name": "Emoglobina Glicosilata (Hb1Ac)",
+        "unit": "%",
+        "language": "it"
+      },
+      "expected": "hba1c",
+      "answer": "abstain",
+      "kind": "missed"
+    },
+    {
+      "id": "row-040",
+      "row": {
+        "name": "TRIGLICERDI",
+        "unit": "mg/dL",
+        "section": "LIPIDOGRAMMA",
+        "language": "it"
+      },
+      "expected": "triglycerides",
+      "answer": "abstain",
+      "kind": "missed"
+    },
+    {
+      "id": "row-041",
+      "row": {
+        "name": "FOSFATASI ALCLINA (ALP)",
+        "unit": "U/L",
+        "specimen": "Siero",
+        "section": "ENZIMI",
+        "language": "it"
+      },
+      "expected": "alp",
+      "answer": "abstain",
+      "kind": "missed"
+    },
+    {
+      "id": "row-042",
+      "row": {
+        "name": "S-LDH",
+        "unit": "mU/mL",
+        "specimen": "Siero",
+        "section": "CHIMICA",
+        "language": "it"
+      },
+      "expected": "ldh",
+      "answer": "abstain",
+      "kind": "missed"
+    },
+    {
+      "id": "row-048",
+      "row": {
+        "name": "VES (1a ora)",
+        "unit": "mm",
+        "specimen": "Sangue intero",
+        "language": "it"
+      },
+      "expected": "esr",
+      "answer": "abstain",
+      "kind": "missed"
+    },
+    {
+      "id": "row-055",
+      "row": {
+        "name": "Glucose, Fasting",
+        "unit": "mg/dL",
+        "specimen": "Serum",
+        "section": "COMPREHENSIVE METABOLIC PANEL",
+        "language": "en"
+      },
+      "expected": "glucose",
+      "answer": "abstain",
+      "kind": "missed"
+    },
+    {
+      "id": "row-061",
+      "row": {
+        "name": "LDL-C (Calculated)",
+        "unit": "mg/dL",
+        "section": "CARDIOMETABOLIC PANEL",
+        "language": "en"
+      },
+      "expected": "ldl-calc",
+      "answer": "abstain",
+      "kind": "missed"
+    },
+    {
+      "id": "row-064",
+      "row": {
+        "name": "Alanine Transaminase (ALT)",
+        "unit": "IU/L",
+        "section": "Liver Function Tests",
+        "language": "en"
+      },
+      "expected": "alt",
+      "answer": "abstain",
+      "kind": "missed"
+    },
+    {
+      "id": "row-078",
+      "row": {
+        "name": "TP",
+        "unit": "g/dL",
+        "language": "en"
+      },
+      "expected": "protein-total",
+      "answer": "abstain",
+      "kind": "missed"
+    },
+    {
+      "id": "row-079",
+      "row": {
+        "name": "PCV",
+        "unit": "L/L",
+        "specimen": "Whole Blood",
+        "section": "HEMATOLOGY",
+        "language": "en"
+      },
+      "expected": "hematocrit",
+      "answer": "abstain",
+      "kind": "missed"
+    },
+    {
+      "id": "row-089",
+      "row": {
+        "name": "P",
+        "unit": "mmol/L",
+        "specimen": "Serum",
+        "section": "BONE PROFILE",
+        "language": "en"
+      },
+      "expected": "phosphate",
+      "answer": "abstain",
+      "kind": "missed"
+    },
+    {
+      "id": "row-095",
+      "row": {
+        "name": "Alkaline Phospatase",
+        "unit": "U/L",
+        "section": "LIVER PANEL",
+        "language": "en"
+      },
+      "expected": "alp",
+      "answer": "abstain",
+      "kind": "missed"
+    },
+    {
+      "id": "row-096",
+      "row": {
+        "name": "Bilirubin, Dirct",
+        "unit": "mg/dL",
+        "specimen": "Serum",
+        "section": "HEPATIC",
+        "language": "en"
+      },
+      "expected": "bilirubin-direct",
+      "answer": "abstain",
+      "kind": "missed"
+    },
+    {
+      "id": "row-097",
+      "row": {
+        "name": "Hemoglobn A1c",
+        "unit": "mmol/mol",
+        "language": "en"
+      },
+      "expected": "hba1c",
+      "answer": "abstain",
+      "kind": "missed"
+    }
+  ]
+}
