@@ -32,7 +32,7 @@ Two rows are the same test when all of these match:
 
 Open a **Wrong or missing test** issue. Write only the printed name, unit, specimen and section title. Never add results, dates, names or a picture of the report.
 
-A maintainer checks the report and the right answer. The `accepted` label then opens a pull request with the new case.
+A maintainer checks the report and the right answer. The `accepted` label then opens a pull request with the new case. The maintainer closes and reopens it to start the automatic check.
 
 ## Improve it
 
@@ -53,7 +53,9 @@ So a merge, or a change still under discussion, can never reach patients by itse
 
 ## What the numbers mean
 
-Results are not an accuracy estimate for real reports. The `seed` cases were written by people who knew the rules, and `report` cases exist because something went wrong.
+On 99 invented rows it had never seen, version 0.1.0 confused no test, recognised 74% of those in its table and abstained on the rest. See the [full results and limits](measurements/0.1.0/RESULTS.md). They do not estimate accuracy on real reports.
+
+The cases in `cases.jsonl` are a safety net, not a measurement. The `seed` cases were written by people who knew the rules, and `report` cases exist because something went wrong.
 
 For a fairer measure we need `independent` cases: rows written by someone who has not looked at `src/lab_normaliser/lab_tests.json`, sent before checking the result. These are especially welcome.
 
@@ -62,6 +64,12 @@ For a fairer measure we need `independent` cases: rows written by someone who ha
 - The **name**, **unit**, **specimen** and **section** must agree. If they contradict each other, it abstains.
 - If nothing says the specimen, it assumes **blood**. It abstains when the same name and unit are also used for urine, as with glucose.
 - It does not cover 24-hour collections, load tests, capillary or arterial blood, or other fluids, so it abstains.
+
+## Install
+
+```sh
+pip install "lab-normaliser @ git+https://github.com/ondevice-med-ai/lab-normaliser@v0.1.0"
+```
 
 ## Limits
 
