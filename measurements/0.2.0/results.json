@@ -1,0 +1,460 @@
+{
+  "excluded": [
+    "row-052",
+    "row-083"
+  ],
+  "versions": {
+    "0.1.0": {
+      "all": {
+        "rows": 90,
+        "wrong_test": 0,
+        "in_table": 50,
+        "recognised": 36,
+        "missed": 14,
+        "should_abstain": 40,
+        "abstained": 40
+      },
+      "typical": {
+        "rows": 41,
+        "wrong_test": 0,
+        "in_table": 40,
+        "recognised": 31,
+        "missed": 9,
+        "should_abstain": 1,
+        "abstained": 1
+      },
+      "hard": {
+        "rows": 49,
+        "wrong_test": 0,
+        "in_table": 10,
+        "recognised": 5,
+        "missed": 5,
+        "should_abstain": 39,
+        "abstained": 39
+      },
+      "it": {
+        "rows": 47,
+        "wrong_test": 0,
+        "in_table": 27,
+        "recognised": 21,
+        "missed": 6,
+        "should_abstain": 20,
+        "abstained": 20
+      },
+      "en": {
+        "rows": 43,
+        "wrong_test": 0,
+        "in_table": 23,
+        "recognised": 15,
+        "missed": 8,
+        "should_abstain": 20,
+        "abstained": 20
+      },
+      "wrong_test_upper_95": 0.0327,
+      "errors": [
+        {
+          "id": "row-003",
+          "row": {
+            "name": "HGB - Emoglobina",
+            "unit": "g/dL",
+            "section": "Emocromo",
+            "language": "it"
+          },
+          "expected": "hemoglobin",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-010",
+          "row": {
+            "name": "S-Creatinina (enzimatica)",
+            "unit": "mg/dL",
+            "specimen": "Siero",
+            "section": "FUNZIONALITA' RENALE",
+            "language": "it"
+          },
+          "expected": "creatinine",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-031",
+          "row": {
+            "name": "Tempo di Protrombina (PT) - INR",
+            "unit": "INR",
+            "specimen": "Plasma citrato",
+            "section": "COAGULAZIONE",
+            "language": "it"
+          },
+          "expected": "inr",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-034",
+          "row": {
+            "name": "VES (1a ora)",
+            "unit": "mm/h",
+            "specimen": "Sangue EDTA",
+            "section": "Flogosi",
+            "language": "it"
+          },
+          "expected": "esr",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-038",
+          "row": {
+            "name": "PT",
+            "unit": "g/dL",
+            "specimen": "Siero",
+            "section": "SIEROPROTEINE",
+            "language": "it"
+          },
+          "expected": "protein-total",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-047",
+          "row": {
+            "name": "Leucociti",
+            "unit": "/campo (400x)",
+            "section": "ESAME MICROSCOPICO SEDIMENTO URINARIO",
+            "language": "it"
+          },
+          "expected": "urine-sediment-wbc",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-077",
+          "row": {
+            "name": "Neutrophils (Abs)",
+            "unit": "10^9/L",
+            "section": "WBC Differential",
+            "language": "en"
+          },
+          "expected": "neutrophils-count",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-078",
+          "row": {
+            "name": "Glucose, Fasting",
+            "unit": "mg/dL",
+            "specimen": "Serum",
+            "section": "COMPREHENSIVE METABOLIC PANEL",
+            "language": "en"
+          },
+          "expected": "glucose",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-095",
+          "row": {
+            "name": "Iron, Total",
+            "unit": "ug/dL",
+            "specimen": "Serum",
+            "section": "IRON STUDIES",
+            "language": "en"
+          },
+          "expected": "iron",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-100",
+          "row": {
+            "name": "PT / INR",
+            "unit": "INR",
+            "specimen": "Citrated Plasma",
+            "section": "COAGULATION",
+            "language": "en"
+          },
+          "expected": "inr",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-103",
+          "row": {
+            "name": "ESR (Westergren)",
+            "unit": "mm/hr",
+            "specimen": "Whole Blood",
+            "language": "en"
+          },
+          "expected": "esr",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-133",
+          "row": {
+            "name": "T. Bili",
+            "unit": "mg/dL",
+            "language": "en"
+          },
+          "expected": "bilirubin-total",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-135",
+          "row": {
+            "name": "Creatnine",
+            "unit": "umol/L",
+            "section": "CHEM-7",
+            "language": "en"
+          },
+          "expected": "creatinine",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-136",
+          "row": {
+            "name": "Hemaglobin",
+            "unit": "g/L",
+            "specimen": "Whole Blood",
+            "section": "CBC",
+            "language": "en"
+          },
+          "expected": "hemoglobin",
+          "answer": "abstain",
+          "kind": "missed"
+        }
+      ]
+    },
+    "0.2.0": {
+      "all": {
+        "rows": 90,
+        "wrong_test": 0,
+        "in_table": 50,
+        "recognised": 37,
+        "missed": 13,
+        "should_abstain": 40,
+        "abstained": 40
+      },
+      "typical": {
+        "rows": 41,
+        "wrong_test": 0,
+        "in_table": 40,
+        "recognised": 32,
+        "missed": 8,
+        "should_abstain": 1,
+        "abstained": 1
+      },
+      "hard": {
+        "rows": 49,
+        "wrong_test": 0,
+        "in_table": 10,
+        "recognised": 5,
+        "missed": 5,
+        "should_abstain": 39,
+        "abstained": 39
+      },
+      "it": {
+        "rows": 47,
+        "wrong_test": 0,
+        "in_table": 27,
+        "recognised": 22,
+        "missed": 5,
+        "should_abstain": 20,
+        "abstained": 20
+      },
+      "en": {
+        "rows": 43,
+        "wrong_test": 0,
+        "in_table": 23,
+        "recognised": 15,
+        "missed": 8,
+        "should_abstain": 20,
+        "abstained": 20
+      },
+      "wrong_test_upper_95": 0.0327,
+      "errors": [
+        {
+          "id": "row-003",
+          "row": {
+            "name": "HGB - Emoglobina",
+            "unit": "g/dL",
+            "section": "Emocromo",
+            "language": "it"
+          },
+          "expected": "hemoglobin",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-010",
+          "row": {
+            "name": "S-Creatinina (enzimatica)",
+            "unit": "mg/dL",
+            "specimen": "Siero",
+            "section": "FUNZIONALITA' RENALE",
+            "language": "it"
+          },
+          "expected": "creatinine",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-031",
+          "row": {
+            "name": "Tempo di Protrombina (PT) - INR",
+            "unit": "INR",
+            "specimen": "Plasma citrato",
+            "section": "COAGULAZIONE",
+            "language": "it"
+          },
+          "expected": "inr",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-038",
+          "row": {
+            "name": "PT",
+            "unit": "g/dL",
+            "specimen": "Siero",
+            "section": "SIEROPROTEINE",
+            "language": "it"
+          },
+          "expected": "protein-total",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-047",
+          "row": {
+            "name": "Leucociti",
+            "unit": "/campo (400x)",
+            "section": "ESAME MICROSCOPICO SEDIMENTO URINARIO",
+            "language": "it"
+          },
+          "expected": "urine-sediment-wbc",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-077",
+          "row": {
+            "name": "Neutrophils (Abs)",
+            "unit": "10^9/L",
+            "section": "WBC Differential",
+            "language": "en"
+          },
+          "expected": "neutrophils-count",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-078",
+          "row": {
+            "name": "Glucose, Fasting",
+            "unit": "mg/dL",
+            "specimen": "Serum",
+            "section": "COMPREHENSIVE METABOLIC PANEL",
+            "language": "en"
+          },
+          "expected": "glucose",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-095",
+          "row": {
+            "name": "Iron, Total",
+            "unit": "ug/dL",
+            "specimen": "Serum",
+            "section": "IRON STUDIES",
+            "language": "en"
+          },
+          "expected": "iron",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-100",
+          "row": {
+            "name": "PT / INR",
+            "unit": "INR",
+            "specimen": "Citrated Plasma",
+            "section": "COAGULATION",
+            "language": "en"
+          },
+          "expected": "inr",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-103",
+          "row": {
+            "name": "ESR (Westergren)",
+            "unit": "mm/hr",
+            "specimen": "Whole Blood",
+            "language": "en"
+          },
+          "expected": "esr",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-133",
+          "row": {
+            "name": "T. Bili",
+            "unit": "mg/dL",
+            "language": "en"
+          },
+          "expected": "bilirubin-total",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-135",
+          "row": {
+            "name": "Creatnine",
+            "unit": "umol/L",
+            "section": "CHEM-7",
+            "language": "en"
+          },
+          "expected": "creatinine",
+          "answer": "abstain",
+          "kind": "missed"
+        },
+        {
+          "id": "row-136",
+          "row": {
+            "name": "Hemaglobin",
+            "unit": "g/L",
+            "specimen": "Whole Blood",
+            "section": "CBC",
+            "language": "en"
+          },
+          "expected": "hemoglobin",
+          "answer": "abstain",
+          "kind": "missed"
+        }
+      ]
+    }
+  },
+  "different": [
+    {
+      "id": "row-034",
+      "row": {
+        "name": "VES (1a ora)",
+        "unit": "mm/h",
+        "specimen": "Sangue EDTA",
+        "section": "Flogosi",
+        "language": "it"
+      },
+      "expected": "esr",
+      "0.1.0": "abstain",
+      "0.2.0": "esr"
+    }
+  ]
+}
