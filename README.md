@@ -53,7 +53,7 @@ So a merge, or a change still under discussion, can never reach patients by itse
 
 ## What the numbers mean
 
-On 99 invented rows it had never seen, version 0.1.0 confused no test, recognised 74% of those in its table and abstained on the rest. See the [full results and limits](measurements/0.1.0/RESULTS.md). They do not estimate accuracy on real reports.
+On 90 invented rows it had never seen, version 0.2.0 confused no test, recognised 74% of those in its table and abstained on the rest. Version 0.1.0 did almost the same on those rows. See the [full results and limits](measurements/0.2.0/RESULTS.md). They do not estimate accuracy on real reports.
 
 The cases in `cases.jsonl` are a safety net, not a measurement. The `seed` cases were written by people who knew the rules, and `report` cases exist because something went wrong.
 
@@ -70,7 +70,7 @@ For a fairer measure we need `independent` cases: rows written by someone who ha
 ## Install
 
 ```sh
-pip install "lab-normaliser @ git+https://github.com/ondevice-med-ai/lab-normaliser@v0.1.0"
+pip install "lab-normaliser @ git+https://github.com/ondevice-med-ai/lab-normaliser@v0.2.0"
 ```
 
 ## Limits
