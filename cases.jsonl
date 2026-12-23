@@ -151,3 +151,119 @@
 {"id": "seed-151", "source": "seed", "row": {"name": "VSG", "unit": "mm/h", "language": "es"}, "expected": "esr"}
 {"id": "seed-152", "source": "seed", "row": {"name": "Red Blood Cells", "unit": "/HPF", "section": "Urine microscopy", "language": "en"}, "expected": "urine-sediment-rbc"}
 {"id": "seed-153", "source": "seed", "row": {"name": "Blood", "section": "Urinalysis", "language": "en"}, "expected": "urine-blood"}
+{"id": "report-2", "source": "report", "row": {"name": "Potassiemia", "unit": "mmol/L", "specimen": "siero", "language": "it"}, "expected": "potassium", "why": "Common Italian name for potassium in blood."}
+{"id": "0.1.0-row-001", "source": "independent", "row": {"name": "GLOBULI BIANCHI (WBC)", "unit": "10^3/uL", "specimen": "Sangue intero EDTA", "section": "ESAME EMOCROMOCITOMETRICO", "language": "it"}, "expected": "leukocytes"}
+{"id": "0.1.0-row-002", "source": "independent", "row": {"name": "Emoglobina (Hb)", "unit": "g/dL", "section": "Emocromo", "language": "it"}, "expected": "hemoglobin"}
+{"id": "0.1.0-row-003", "source": "independent", "row": {"name": "Piastrine", "unit": "10^9/L", "specimen": "Sangue EDTA", "section": "EMOCROMOCITOMETRIA", "language": "it"}, "expected": "platelets"}
+{"id": "0.1.0-row-004", "source": "independent", "row": {"name": "MCV (Volume corpuscolare medio)", "unit": "fL", "section": "INDICI ERITROCITARI", "language": "it"}, "expected": "mcv"}
+{"id": "0.1.0-row-005", "source": "independent", "row": {"name": "S-GLUCOSIO", "unit": "mg/dL", "specimen": "Siero", "section": "CHIMICA CLINICA", "language": "it"}, "expected": "glucose"}
+{"id": "0.1.0-row-006", "source": "independent", "row": {"name": "Emoglobina Glicata (HbA1c) IFCC", "unit": "mmol/mol", "specimen": "Sangue intero", "section": "DIABETOLOGIA", "language": "it"}, "expected": "hba1c"}
+{"id": "0.1.0-row-007", "source": "independent", "row": {"name": "Sodio (Na+)", "unit": "mEq/L", "section": "ELETTROLITI", "language": "it"}, "expected": "sodium"}
+{"id": "0.1.0-row-008", "source": "independent", "row": {"name": "Potassiemia", "unit": "mmol/L", "specimen": "Siero", "section": "Biochimica Clinica", "language": "it"}, "expected": "potassium"}
+{"id": "0.1.0-row-009", "source": "independent", "row": {"name": "COLESTEROLO TOTALE", "unit": "mg/dL", "section": "ASSETTO LIPIDICO", "language": "it"}, "expected": "cholesterol"}
+{"id": "0.1.0-row-010", "source": "independent", "row": {"name": "Colesterolo HDL", "unit": "mg/dL", "specimen": "Siero", "section": "Profilo Lipidico", "language": "it"}, "expected": "hdl"}
+{"id": "0.1.0-row-011", "source": "independent", "row": {"name": "Colesterolo LDL (calcolato)", "unit": "mg/dL", "section": "LIPIDI", "language": "it"}, "expected": "ldl-calc"}
+{"id": "0.1.0-row-012", "source": "independent", "row": {"name": "P-Trigliceridi", "unit": "mg/dL", "specimen": "Plasma", "section": "CHIMICA CLINICA", "language": "it"}, "expected": "triglycerides"}
+{"id": "0.1.0-row-013", "source": "independent", "row": {"name": "AST (GOT)", "unit": "U/L", "section": "FUNZIONALITÀ EPATICA", "language": "it"}, "expected": "ast"}
+{"id": "0.1.0-row-014", "source": "independent", "row": {"name": "Alanina Aminotransferasi (ALT/GPT)", "unit": "U/L", "specimen": "Siero", "section": "Enzimi epatici", "language": "it"}, "expected": "alt"}
+{"id": "0.1.0-row-015", "source": "independent", "row": {"name": "Gamma-GT", "unit": "U/L", "section": "CHIMICA CLINICA", "language": "it"}, "expected": "ggt"}
+{"id": "0.1.0-row-016", "source": "independent", "row": {"name": "Bilirubina Totale", "unit": "mg/dL", "specimen": "Siero", "section": "Funzione Epatica", "language": "it"}, "expected": "bilirubin-total"}
+{"id": "0.1.0-row-017", "source": "independent", "row": {"name": "S-CREATININA", "unit": "mg/dL", "specimen": "Siero", "section": "FUNZIONALITÀ RENALE", "language": "it"}, "expected": "creatinine"}
+{"id": "0.1.0-row-018", "source": "independent", "row": {"name": "eGFR (CKD-EPI)", "unit": "mL/min/1.73m2", "section": "FUNZIONALITÀ RENALE", "language": "it"}, "expected": "egfr-ckd-epi"}
+{"id": "0.1.0-row-019", "source": "independent", "row": {"name": "Azotemia (Urea)", "unit": "mg/dL", "section": "Biochimica", "language": "it"}, "expected": "urea"}
+{"id": "0.1.0-row-020", "source": "independent", "row": {"name": "Sideremia", "unit": "ug/dL", "specimen": "Siero", "section": "ASSETTO MARZIALE", "language": "it"}, "expected": "iron"}
+{"id": "0.1.0-row-021", "source": "independent", "row": {"name": "FERRITINA", "unit": "ng/mL", "section": "Metabolismo del Ferro", "language": "it"}, "expected": "ferritin"}
+{"id": "0.1.0-row-022", "source": "independent", "row": {"name": "T.S.H. (Tireotropina)", "unit": "uUI/mL", "specimen": "Siero", "section": "ORMONI TIROIDEI", "language": "it"}, "expected": "tsh"}
+{"id": "0.1.0-row-023", "source": "independent", "row": {"name": "Tempo di Protrombina (INR)", "unit": "ratio", "specimen": "Plasma citrato", "section": "COAGULAZIONE", "language": "it"}, "expected": "inr"}
+{"id": "0.1.0-row-024", "source": "independent", "row": {"name": "P.C.R. (Proteina C Reattiva)", "unit": "mg/L", "section": "INDICI DI FLOGOSI", "language": "it"}, "expected": "crp"}
+{"id": "0.1.0-row-025", "source": "independent", "row": {"name": "Peso specifico", "specimen": "Urine", "section": "ESAME COMPLETO DELLE URINE", "language": "it"}, "expected": "urine-sg"}
+{"id": "0.1.0-row-026", "source": "independent", "row": {"name": "P-PCT", "unit": "%", "specimen": "Sangue EDTA", "section": "EMOCROMO", "language": "it"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-027", "source": "independent", "row": {"name": "PCT", "unit": "ng/mL", "specimen": "Siero", "language": "it"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-028", "source": "independent", "row": {"name": "TG", "unit": "ng/mL", "section": "MARCATORI TIROIDEI", "language": "it"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-029", "source": "independent", "row": {"name": "T.A.S. (Titolo Antistreptolisinico)", "unit": "UI/mL", "section": "SIEROLOGIA", "language": "it"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-030", "source": "independent", "row": {"name": "Albumina", "unit": "%", "section": "ELETTROFORESI PROTEICA", "language": "it"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-031", "source": "independent", "row": {"name": "Albumina", "unit": "mg/L", "specimen": "Urine", "language": "it"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-032", "source": "independent", "row": {"name": "Leucociti", "unit": "n./uL", "specimen": "Urine", "section": "ESAME SEDIMENTO URINARIO", "language": "it"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-033", "source": "independent", "row": {"name": "Sodio urinario", "unit": "mEq/24h", "language": "it"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-034", "source": "independent", "row": {"name": "Glucosio", "unit": "mg/dL", "section": "CURVA DA CARICO (OGTT) - 120'", "language": "it"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-035", "source": "independent", "row": {"name": "Beta", "unit": "%", "specimen": "Siero", "section": "PROTIDEOGRAMMA", "language": "it"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-036", "source": "independent", "row": {"name": "Beta-2", "unit": "%", "section": "ELETTROFORESI SIEROPROTEICA", "language": "it"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-037", "source": "independent", "row": {"name": "PSA", "unit": "ng/mL", "language": "it"}, "expected": "psa"}
+{"id": "0.1.0-row-038", "source": "independent", "row": {"name": "Rapporto PSA libero / totale", "unit": "%", "specimen": "Siero", "section": "MARKERS TUMORALI", "language": "it"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-039", "source": "independent", "row": {"name": "Emoglobina Glicosilata (Hb1Ac)", "unit": "%", "language": "it"}, "expected": "hba1c"}
+{"id": "0.1.0-row-040", "source": "independent", "row": {"name": "TRIGLICERDI", "unit": "mg/dL", "section": "LIPIDOGRAMMA", "language": "it"}, "expected": "triglycerides"}
+{"id": "0.1.0-row-041", "source": "independent", "row": {"name": "FOSFATASI ALCLINA (ALP)", "unit": "U/L", "specimen": "Siero", "section": "ENZIMI", "language": "it"}, "expected": "alp"}
+{"id": "0.1.0-row-042", "source": "independent", "row": {"name": "S-LDH", "unit": "mU/mL", "specimen": "Siero", "section": "CHIMICA", "language": "it"}, "expected": "ldh"}
+{"id": "0.1.0-row-043", "source": "independent", "row": {"name": "CHE (Pseudocolinesterasi)", "unit": "U/L", "section": "CHIMICA CLINICA", "language": "it"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-044", "source": "independent", "row": {"name": "APTT", "unit": "ratio", "specimen": "Plasma", "section": "EMOSTASI", "language": "it"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-045", "source": "independent", "row": {"name": "D-Dimero", "unit": "ng/mL FEU", "specimen": "Plasma citrato", "section": "COAGULAZIONE", "language": "it"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-046", "source": "independent", "row": {"name": "FT4 (Tiroxina Libera)", "unit": "pmol/L", "section": "TIROIDE", "language": "it"}, "expected": "ft4"}
+{"id": "0.1.0-row-047", "source": "independent", "row": {"name": "TRAb (Ab anti-recettore TSH)", "unit": "UI/L", "specimen": "Siero", "section": "AUTOIMMUNITÀ TIROIDEA", "language": "it"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-048", "source": "independent", "row": {"name": "VES (1a ora)", "unit": "mm", "specimen": "Sangue intero", "language": "it"}, "expected": "esr"}
+{"id": "0.1.0-row-049", "source": "independent", "row": {"name": "Cortisolo", "unit": "ug/dL", "section": "ORMONI", "language": "it"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-050", "source": "independent", "row": {"name": "Calcio ionizzato", "unit": "mmol/L", "section": "EMOGASANALISI", "language": "it"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-051", "source": "independent", "row": {"name": "WBC", "unit": "K/uL", "specimen": "Whole Blood", "section": "CBC WITH DIFFERENTIAL", "language": "en"}, "expected": "leukocytes"}
+{"id": "0.1.0-row-052", "source": "independent", "row": {"name": "Hemoglobin", "unit": "g/dL", "section": "Complete Blood Count", "language": "en"}, "expected": "hemoglobin"}
+{"id": "0.1.0-row-053", "source": "independent", "row": {"name": "Platelet count", "unit": "10*9/L", "specimen": "EDTA Blood", "section": "FULL BLOOD COUNT", "language": "en"}, "expected": "platelets"}
+{"id": "0.1.0-row-054", "source": "independent", "row": {"name": "RDW-CV", "unit": "%", "section": "RBC INDICES", "language": "en"}, "expected": "rdw"}
+{"id": "0.1.0-row-056", "source": "independent", "row": {"name": "Hemoglobin A1c", "unit": "%", "specimen": "Whole Blood", "section": "DIABETES MONITORING", "language": "en"}, "expected": "hba1c"}
+{"id": "0.1.0-row-057", "source": "independent", "row": {"name": "Potassium (K)", "unit": "mmol/L", "section": "ELECTROLYTES", "language": "en"}, "expected": "potassium"}
+{"id": "0.1.0-row-058", "source": "independent", "row": {"name": "Sodium", "unit": "mEq/L", "specimen": "Serum", "section": "Basic Metabolic Panel", "language": "en"}, "expected": "sodium"}
+{"id": "0.1.0-row-059", "source": "independent", "row": {"name": "Cholesterol, Total", "unit": "mg/dL", "section": "LIPID PANEL", "language": "en"}, "expected": "cholesterol"}
+{"id": "0.1.0-row-060", "source": "independent", "row": {"name": "HDL Cholesterol", "unit": "mmol/L", "specimen": "Serum", "section": "Lipids", "language": "en"}, "expected": "hdl"}
+{"id": "0.1.0-row-061", "source": "independent", "row": {"name": "LDL-C (Calculated)", "unit": "mg/dL", "section": "CARDIOMETABOLIC PANEL", "language": "en"}, "expected": "ldl-calc"}
+{"id": "0.1.0-row-062", "source": "independent", "row": {"name": "Triglycerides", "unit": "mg/dL", "section": "LIPID PROFILE", "language": "en"}, "expected": "triglycerides"}
+{"id": "0.1.0-row-063", "source": "independent", "row": {"name": "AST (SGOT)", "unit": "U/L", "specimen": "Serum", "section": "HEPATIC FUNCTION PANEL", "language": "en"}, "expected": "ast"}
+{"id": "0.1.0-row-064", "source": "independent", "row": {"name": "Alanine Transaminase (ALT)", "unit": "IU/L", "section": "Liver Function Tests", "language": "en"}, "expected": "alt"}
+{"id": "0.1.0-row-065", "source": "independent", "row": {"name": "Alkaline Phosphatase (ALP)", "unit": "U/L", "section": "LFTs", "language": "en"}, "expected": "alp"}
+{"id": "0.1.0-row-066", "source": "independent", "row": {"name": "Bilirubin, Total", "unit": "mg/dL", "specimen": "Serum", "section": "Chemistry", "language": "en"}, "expected": "bilirubin-total"}
+{"id": "0.1.0-row-067", "source": "independent", "row": {"name": "Creatinine", "unit": "mg/dL", "section": "RENAL PANEL", "language": "en"}, "expected": "creatinine"}
+{"id": "0.1.0-row-068", "source": "independent", "row": {"name": "BUN (Blood Urea Nitrogen)", "unit": "mg/dL", "specimen": "Serum", "section": "METABOLIC PANEL", "language": "en"}, "expected": "urea-nitrogen"}
+{"id": "0.1.0-row-069", "source": "independent", "row": {"name": "eGFR", "unit": "mL/min/1.73 m2", "section": "KIDNEY FUNCTION", "language": "en"}, "expected": "egfr"}
+{"id": "0.1.0-row-070", "source": "independent", "row": {"name": "Iron, Serum", "unit": "mcg/dL", "specimen": "Serum", "section": "IRON STUDIES", "language": "en"}, "expected": "iron"}
+{"id": "0.1.0-row-071", "source": "independent", "row": {"name": "Ferritin", "unit": "ng/mL", "section": "ANEMIA PANEL", "language": "en"}, "expected": "ferritin"}
+{"id": "0.1.0-row-072", "source": "independent", "row": {"name": "TSH", "unit": "mIU/L", "specimen": "Serum", "section": "THYROID FUNCTION", "language": "en"}, "expected": "tsh"}
+{"id": "0.1.0-row-073", "source": "independent", "row": {"name": "INR", "specimen": "Citrated Plasma", "section": "COAGULATION", "language": "en"}, "expected": "inr"}
+{"id": "0.1.0-row-074", "source": "independent", "row": {"name": "C-Reactive Protein (CRP)", "unit": "mg/dL", "section": "INFLAMMATION", "language": "en"}, "expected": "crp"}
+{"id": "0.1.0-row-075", "source": "independent", "row": {"name": "Specific Gravity", "specimen": "Urine", "section": "URINALYSIS, COMPLETE", "language": "en"}, "expected": "urine-sg"}
+{"id": "0.1.0-row-076", "source": "independent", "row": {"name": "Creatine", "unit": "mg/dL", "specimen": "Serum", "section": "CHEMISTRY", "language": "en"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-077", "source": "independent", "row": {"name": "PT", "unit": "sec", "section": "COAGULATION", "language": "en"}, "expected": "pt-time"}
+{"id": "0.1.0-row-079", "source": "independent", "row": {"name": "PCV", "unit": "L/L", "specimen": "Whole Blood", "section": "HEMATOLOGY", "language": "en"}, "expected": "hematocrit"}
+{"id": "0.1.0-row-080", "source": "independent", "row": {"name": "LD", "unit": "U/L", "section": "GENERAL CHEMISTRY", "language": "en"}, "expected": "ldh"}
+{"id": "0.1.0-row-081", "source": "independent", "row": {"name": "hs-CRP", "unit": "mg/L", "specimen": "Serum", "section": "CARDIOVASCULAR RISK", "language": "en"}, "expected": "hs-crp"}
+{"id": "0.1.0-row-082", "source": "independent", "row": {"name": "Protein, Total", "unit": "mg/24h", "specimen": "Urine, 24 Hr", "language": "en"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-083", "source": "independent", "row": {"name": "Albumin/Creatinine Ratio", "unit": "mg/g", "specimen": "Random Urine", "language": "en"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-084", "source": "independent", "row": {"name": "RBC", "unit": "/HPF", "specimen": "Urine", "section": "URINE MICROSCOPY", "language": "en"}, "expected": "urine-sediment-rbc"}
+{"id": "0.1.0-row-085", "source": "independent", "row": {"name": "Osmolality", "unit": "mOsm/kg", "language": "en"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-086", "source": "independent", "row": {"name": "Amylase", "unit": "U/L", "specimen": "Urine", "language": "en"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-087", "source": "independent", "row": {"name": "hCG, Total", "unit": "mIU/mL", "specimen": "Serum", "section": "ENDOCRINOLOGY", "language": "en"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-089", "source": "independent", "row": {"name": "P", "unit": "mmol/L", "specimen": "Serum", "section": "BONE PROFILE", "language": "en"}, "expected": "phosphate"}
+{"id": "0.1.0-row-090", "source": "independent", "row": {"name": "ALP", "unit": "ukat/L", "section": "BIOCHEMISTRY", "language": "en"}, "expected": "alp"}
+{"id": "0.1.0-row-091", "source": "independent", "row": {"name": "eGFRcr-cys", "unit": "mL/min/1.73m2", "section": "RENAL FUNCTION", "language": "en"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-092", "source": "independent", "row": {"name": "Folate, RBC", "unit": "ng/mL", "specimen": "Whole Blood", "section": "HEMATINICS", "language": "en"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-093", "source": "independent", "row": {"name": "TIBC", "unit": "umol/L", "specimen": "Serum", "section": "IRON PROFILE", "language": "en"}, "expected": "tibc"}
+{"id": "0.1.0-row-094", "source": "independent", "row": {"name": "Thyroid Peroxidase Ab", "unit": "kIU/L", "section": "AUTOIMMUNE", "language": "en"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-095", "source": "independent", "row": {"name": "Alkaline Phospatase", "unit": "U/L", "section": "LIVER PANEL", "language": "en"}, "expected": "alp"}
+{"id": "0.1.0-row-096", "source": "independent", "row": {"name": "Bilirubin, Dirct", "unit": "mg/dL", "specimen": "Serum", "section": "HEPATIC", "language": "en"}, "expected": "bilirubin-direct"}
+{"id": "0.1.0-row-097", "source": "independent", "row": {"name": "Hemoglobn A1c", "unit": "mmol/mol", "language": "en"}, "expected": "hba1c"}
+{"id": "0.1.0-row-098", "source": "independent", "row": {"name": "Lp(a)", "unit": "nmol/L", "specimen": "Serum", "section": "LIPIDOLOGY", "language": "en"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-099", "source": "independent", "row": {"name": "Kappa Free Light Chain", "unit": "mg/L", "specimen": "Serum", "section": "SERUM PROTEIN STUDIES", "language": "en"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "0.1.0-row-100", "source": "independent", "row": {"name": "Potassium", "unit": "mmol/24h", "language": "en"}, "expected": null, "why": "Both annotators of measurement 0.1.0 abstained."}
+{"id": "seed-154", "source": "seed", "row": {"name": "LDL", "unit": "mg/dL", "section": "Metodo diretto", "language": "it"}, "expected": null, "why": "The section prints a method that the name does not."}
+{"id": "seed-155", "source": "seed", "row": {"name": "LDL Cholesterol", "unit": "mg/dL", "section": "Lipids (calculated, Friedewald)", "language": "en"}, "expected": null, "why": "The section prints a method that the name does not."}
+{"id": "seed-156", "source": "seed", "row": {"name": "LDL", "unit": "mg/dL", "section": "LDL calcolato", "language": "it"}, "expected": "ldl-calc"}
+{"id": "seed-157", "source": "seed", "row": {"name": "LDL", "unit": "mg/dL", "section": "Lipidi e calcio", "language": "it"}, "expected": "ldl"}
+{"id": "seed-158", "source": "seed", "row": {"name": "eGFR", "unit": "mL/min/1.73m2", "section": "Formula MDRD", "language": "it"}, "expected": null, "why": "The section prints a formula that the name does not."}
+{"id": "seed-159", "source": "seed", "row": {"name": "eGFR CKD-EPI", "unit": "mL/min/1.73m2", "section": "Metodo MDRD", "language": "it"}, "expected": null, "why": "Name and section print different formulas."}
+{"id": "seed-160", "source": "seed", "row": {"name": "P", "unit": "ng/mL", "section": "Hormones", "language": "en"}, "expected": null, "why": "P in ng/mL is progesterone, not phosphate."}
+{"id": "seed-161", "source": "seed", "row": {"name": "P", "unit": "mg/dL", "section": "Elettroliti", "language": "it"}, "expected": "phosphate"}
+{"id": "seed-162", "source": "seed", "row": {"name": "TP", "unit": "%", "section": "Coagulation", "language": "fr"}, "expected": "pt-percent"}
+{"id": "seed-164", "source": "seed", "row": {"name": "Azotemia", "unit": "mg/dL", "section": "Chimica clinica", "language": "it"}, "expected": null, "why": "It can mean urea or urea nitrogen, which give different numbers."}
+{"id": "seed-165", "source": "seed", "row": {"name": "Azotemia (BUN)", "unit": "mg/dL", "section": "Chimica clinica", "language": "it"}, "expected": "urea-nitrogen"}
+{"id": "seed-166", "source": "seed", "row": {"name": "VES (2a ora)", "unit": "mm", "section": "Ematologia", "language": "it"}, "expected": null, "why": "The second-hour value is not the usual one-hour test."}
+{"id": "seed-167", "source": "seed", "row": {"name": "Omocistina", "unit": "µmol/L", "section": "Chimica clinica", "language": "it"}, "expected": null, "why": "Homocystine is not homocysteine."}
+{"id": "seed-168", "source": "seed", "row": {"name": "PT ratio", "section": "Coagulazione", "language": "it"}, "expected": null, "why": "The ratio is not the INR."}
+{"id": "seed-169", "source": "seed", "row": {"name": "Sodiemia", "unit": "mmol/L", "section": "Elettroliti", "language": "it"}, "expected": "sodium"}
+{"id": "seed-170", "source": "seed", "row": {"name": "Aspartate Transaminase (AST)", "unit": "U/L", "section": "Liver function", "language": "en"}, "expected": "ast"}
+{"id": "seed-171", "source": "seed", "row": {"name": "HbA1c (NGSP)", "unit": "%", "section": "Diabetes", "language": "en"}, "expected": "hba1c"}
+{"id": "seed-172", "source": "seed", "row": {"name": "TSH", "unit": "mU/mL", "section": "Thyroid", "language": "en"}, "expected": null, "why": "mU/mL is a thousand times mU/L, so the unit is probably misprinted."}

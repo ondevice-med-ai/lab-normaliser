@@ -62,6 +62,8 @@ For a fairer measure we need `independent` cases: rows written by someone who ha
 ## How it decides
 
 - The **name**, **unit**, **specimen** and **section** must agree. If they contradict each other, it abstains.
+- A **method** printed only in the section title, as with "LDL" under "Direct method", is never dropped: it abstains.
+- It does not correct **typing errors**. One letter can separate two real tests, such as homocysteine and homocystine.
 - If nothing says the specimen, it assumes **blood**. It abstains when the same name and unit are also used for urine, as with glucose.
 - It does not cover 24-hour collections, load tests, capillary or arterial blood, or other fluids, so it abstains.
 
