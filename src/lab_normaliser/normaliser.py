@@ -6,13 +6,14 @@ import unicodedata
 from functools import lru_cache
 from pathlib import Path
 
-VERSION = "0.1.0"
+VERSION = "0.2.0"
 
 # Kinds of quantity and the units that express them, after unit_key().
 UNITS = {
     "concentration": {"g/dl", "g/l", "g/100ml", "mg/dl", "mg/l", "mg/ml", "µg/dl", "µg/l", "µg/ml", "ng/dl", "ng/l",
                       "ng/ml", "pg/ml", "mol/l", "mmol/l", "µmol/l", "nmol/l", "pmol/l", "meq/l"},
-    "enzyme activity": {"u/l", "iu/l", "µkat/l"},
+    "phosphate": {"mg/dl", "mg/l", "mmol/l", "meq/l"},  # "P" in ng/mL or nmol/L is progesterone
+    "enzyme activity": {"u/l", "iu/l", "mu/ml", "miu/ml", "µkat/l"},
     "hormone activity": {"miu/l", "µiu/ml", "miu/ml", "mu/l", "µu/ml"},
     "count": {"10^3/µl", "10^6/µl", "10^9/l", "10^12/l", "/µl"},
     "count per field": {"/hpf", "/campo"},
@@ -46,6 +47,15 @@ MARK = re.compile(r"^\s*([bspu])\s*-\s*(?=\w)|\(\s*([bspu])\s*\)", re.I)
 # Words that name the specimen and can be dropped once the specimen is known.
 SPECIMEN_WORDS = {"serum", "siero", "suero", "serique", "plasma", "blood", "sangue", "sang", "sangre", "urine",
                   "urina", "urinario", "urinaria", "urinary", "urines", "orina"}
+
+# Standards that name the calibration, not another test: "HbA1c (IFCC)".
+IGNORED_WORDS = SPECIMEN_WORDS | {"ifcc", "ngsp", "dcct"}
+# Methods that make a different test, and the tests they concern.
+METHODS = {
+    "ldl": {"ldl-direct": re.compile(r"\bdir(?:ett|ect)\w*"),
+            "ldl-calc": re.compile(r"\b(?:calc|calcolat\w*|calculat\w*|calculad\w*|calcule\w*|friedewald|sampson|martin)\b")},
+    "egfr": {"egfr-ckd-epi": re.compile(r"\bckd ?epi\b"), "egfr-mdrd": re.compile(r"\bmdrd\b")},
+}
 
 
 def fold(text):
@@ -112,7 +122,7 @@ def table():
 def known(text):
     """The tests a piece of text can name."""
     words = name_key(text).split()
-    forms = (words, [w for w in words if w not in SPECIMEN_WORDS])
+    forms = (words, [w for w in words if w not in IGNORED_WORDS])
     for form in forms:
         found = table().get(" ".join(form))
         if found:
@@ -134,7 +144,7 @@ def named_tests(printed):
     # "AST (GOT)", "GOT/AST": several names of one test. A part that is not understood, as in
     # "Calcium (ionised)", may change the test, so nothing is guessed.
     parts = [part for part in re.split(r"[()\[\]/]", printed) if name_key(part)]
-    parts = [part for part in parts if not set(name_key(part).split()) <= SPECIMEN_WORDS]
+    parts = [part for part in parts if not set(name_key(part).split()) <= IGNORED_WORDS]
     if not parts:
         return {}
     sets = [known(part) for part in parts]
@@ -147,6 +157,14 @@ def section_tests(row):
     name, section = name_key(row.get("name")).split(), name_key(row.get("section")).split()
     extra = [word for word in section if word not in name and word not in SPECIMEN_WORDS]
     return known(row["section"]) if name and extra and set(name) <= set(section) else None
+
+
+def method_ignored(test_id, row):
+    """True when the section prints a method that the recognised test does not have: "LDL" under "Metodo diretto"."""
+    section = name_key(row.get("section"))
+    return any(pattern.search(section) and test_id != key
+               for family, methods in METHODS.items() if test_id == family or test_id in methods
+               for key, pattern in methods.items())
 
 
 def normalise(row):
@@ -176,4 +194,4 @@ def normalise(row):
         shared = any(test["specimen"] == "urine" for test in tests.values())
         if matches[0]["specimen"] == "urine" or (shared and unit == "/µl"):
             return None
-    return matches[0]["id"]
+    return None if method_ignored(matches[0]["id"], row) else matches[0]["id"]
