@@ -2,7 +2,7 @@
 
 Laboratories print the same test under different names: "Glicemia", "Glucosio" and "Blood glucose". This package recognises them. The repository also holds the **cases** it must get right and a **check** that shows whether a change makes it better.
 
-The OnDevice Med AI app installs this package directly. There is no second copy of the code.
+The [OnDevice Med AI](https://github.com/ondevice-med-ai) app installs this package directly. There is no second copy of the code. The package does not read reports: it receives rows that have already been read.
 
 The worst mistake is confusing two different tests, because their values would end up in the same trend. When a row is not clear, the normaliser abstains.
 
